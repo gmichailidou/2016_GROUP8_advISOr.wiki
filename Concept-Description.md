@@ -26,4 +26,4 @@ The Transportation For All (TFA) application is designed to offer a solution for
 
 Firstly, the user has to define the areas that are not (well) connected to the current public network, based on his choices regarding the related criteria. In order to do that, he has to define a radius from each station/node of the selected mode/s to check whether and which areas are not covered by the network. The radius can be different for the stations in each neighbourhood or for the selected stations and this can be specified according to the statistics of the population in that area. If for example the population of the Area Of Interest (AOI) is higher than a specified by the user threshold and the majority of the population is young people, then the chosen radius would be bigger than when the majority is old people since they can move more difficult and thus the transportation nodes should be more dense.
 
-https://github.com/gmichailidou/GEO1005-1/blob/master/support/20161201_194150.jpg
+![Image 1](https://github.com/gmichailidou/GEO1005-1/blob/master/support/20161201_194150.jpg)
