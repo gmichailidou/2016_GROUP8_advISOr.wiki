@@ -1,5 +1,5 @@
-# DESCRIPTION OF TFA (TRANSPORTATION FOR ALL)
-
+# TFA (TRANSPORTATION FOR ALL) DESCRIPTION
+ 
 ## USER AND NEED
 
 The present SDSS is created to support a Public Transport Operator that owns buses, trams and metros to apply an EU Policy which targets to reduce cars use in the cities. Particularly, the aim of the application is to help the user to decide how its services can be improved to motivate people use more often the public transport. The decision taken by the user is a result of a targeted process since the developments are related with the most critical parameter, which is the cost.
