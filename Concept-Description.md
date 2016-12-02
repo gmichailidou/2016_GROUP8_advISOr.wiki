@@ -4,6 +4,7 @@
 
 The present SDSS is created to support a Public Transport Operator that owns buses, trams and metros to apply an EU Policy which targets to reduce cars use in the cities. Particularly, the aim of the application is to help the user to decide how its services can be improved to motivate people use more often the public transport. The decision taken by the user is a result of a targeted process since the developments are related with the most critical parameter, which is the cost.
 
+![Image0](https://github.com/gmichailidou/GEO1005-1/blob/master/support/image%202.jpg)
 
 ## GENERAL USER REQUIREMENTS
 
