@@ -58,11 +58,11 @@ c.	According to the proposed by the system solution the user has to “take acti
 
 * If the given solution is to “Make the itinerary available for the analysed time-slot” the literally that is the exactly what the user has to do.
 
-* _If the given solution is to “Create a new itinerary” then the user needs to use the related tools and give the coordinates of the starting, ending and intermediate points by clicking on the map.
+* If the given solution is to “Create a new itinerary” then the user needs to use the related tools and give the coordinates of the starting, ending and intermediate points by clicking on the map.
 
-* _If the given solution is to “Insert a node in the isolated area and connect it with the station of the nearby (Itinerary extension)” then the user needs to provide the new node (or nodes) on the map and let the system create the extra route.
+* If the given solution is to “Insert a node in the isolated area and connect it with the station of the nearby (Itinerary extension)” then the user needs to provide the new node (or nodes) on the map and let the system create the extra route.
 
-* _If the given solution is to “Modify the current itinerary of the nearby area or Create new itinerary”, then the user needs to consider the extra time that will be added on the current route and if that will be effective or will cause annoyance to the passengers. Therefore the user must provide a tolerance for the permitted extra time that the route can have. In addition, the user needs to provide the extra node/s in the isolated area and the extra node/s that needed in order to include the desired location in the itinerary. If travel time increases less than the given tolerance then the itinerary will be modify, otherwise the user has to “Create a new itinerary” (see (ii) ). 
+* If the given solution is to “Modify the current itinerary of the nearby area or Create new itinerary”, then the user needs to consider the extra time that will be added on the current route and if that will be effective or will cause annoyance to the passengers. Therefore the user must provide a tolerance for the permitted extra time that the route can have. In addition, the user needs to provide the extra node/s in the isolated area and the extra node/s that needed in order to include the desired location in the itinerary. If travel time increases less than the given tolerance then the itinerary will be modify, otherwise the user has to “Create a new itinerary” (see second option). 
 
 
 ![Image 1](https://github.com/gmichailidou/GEO1005-1/blob/master/support/20161201_194150.jpg)
