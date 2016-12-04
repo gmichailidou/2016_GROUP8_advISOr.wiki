@@ -25,7 +25,7 @@ The Transportation For All (TFA) application is designed to offer a solution for
 
 ## HOW?
 
-##Step 1: Detection of isolated areas
+## Step 1: Detection of isolated areas
 
 Firstly, the user has to define the areas that are not (well) connected to the current public network for a specific time period. To achieve that, he has to define a radius from each station/node of the selected mode/s to check whether and which areas are not covered by the network. In particular:
 
@@ -41,7 +41,7 @@ e.	As a result of the previous step, the user can see which settlements do not h
 
 f.	In order to indicate in which of those isolated areas the public transport services need to be improved, the user needs to consider the total population of each isolated neighbourhood by defining a threshold. If the population of an isolated neighbourhood is very small, then there is no reason to improve the public transport network. 
 
-Step 2: Improvement of public transport provisions
+## Step 2: Improvement of public transport provisions
 
 Three possible methods to improve the public transport provisions are given: improving an existing itinerary (extra node for a mode), increasing the availability of specific itinerary/ies or creating a new itinerary. 
 
