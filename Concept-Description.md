@@ -56,7 +56,7 @@ For the parameter “destination/passes by” the user has to provide the coordi
 
 c.	According to the proposed by the system solution the user has to “take action”!
 
-* _If the given solution is to “Make the itinerary available for the analysed time-slot” the literally that is the exactly what the user has to do.
+* If the given solution is to “Make the itinerary available for the analysed time-slot” the literally that is the exactly what the user has to do.
 
 * _If the given solution is to “Create a new itinerary” then the user needs to use the related tools and give the coordinates of the starting, ending and intermediate points by clicking on the map.
 
