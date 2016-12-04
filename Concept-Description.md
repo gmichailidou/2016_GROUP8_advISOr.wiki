@@ -48,8 +48,9 @@ Three possible methods to improve the public transport provisions are given: imp
 a.	Initially, the user should choose from which isolated area is going to start the analysis. One by one the isolated areas must be chosen and analysed in a different way since they arise from different contributing factors and thus require different solution.
 
 b.	Then the user can require a proposed method to improve the network for the specific AOI. Therefore, the user needs to define the parameters that will help the plugin to process the data of the filtered isolated area. The different cases in which the AOI may be included, the parameters that the user should specify and the proposed by the system solution are given in the table below: 
- 
 
+![Proposed solutions] (https://github.com/gmichailidou/2016_GROUP8_TFA/blob/master/support/Proposed%20solutions.png)
+ 
 For example: The case 2 occurs when there is an itinerary that passes from the observed area but is not available for the filtered day-time period and its route includes stops that are not useful to have for the specific period of time. In detail, it is assumed that the analysis is executed for after midnight cases and the existing itinerary has as destination a university and does not pass from the centre. 
 
 For the parameter “destination/passes by” the user has to provide the coordinates of the desired destination.
