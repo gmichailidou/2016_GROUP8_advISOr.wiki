@@ -25,7 +25,7 @@ The Transportation For All (TFA) application is designed to offer a solution for
 
 ## HOW?
 
-Step 1: Detection of isolated areas
+##Step 1: Detection of isolated areas
 
 Firstly, the user has to define the areas that are not (well) connected to the current public network for a specific time period. To achieve that, he has to define a radius from each station/node of the selected mode/s to check whether and which areas are not covered by the network. In particular:
 
