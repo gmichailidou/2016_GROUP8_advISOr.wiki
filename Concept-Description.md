@@ -25,6 +25,30 @@ The Transportation For All (TFA) application is designed to offer a solution for
 
 ## HOW?
 
-Firstly, the user has to define the areas that are not (well) connected to the current public network, based on his choices regarding the related criteria. In order to do that, he has to define a radius from each station/node of the selected mode/s to check whether and which areas are not covered by the network. The radius can be different for the stations in each neighbourhood or for the selected stations and this can be specified according to the statistics of the population in that area. If for example the population of the Area Of Interest (AOI) is higher than a specified by the user threshold and the majority of the population is young people, then the chosen radius would be bigger than when the majority is old people since they can move more difficult and thus the transportation nodes should be more dense.
+Step 1: Detection of isolated areas
+
+Firstly, the user has to define the areas that are not (well) connected to the current public network for a specific time period. To achieve that, he has to define a radius from each station/node of the selected mode/s to check whether and which areas are not covered by the network. In particular:
+a.	The user can select mode/s to filter the analysis based on what mode he believes is most suitable/easy/feasible to improve in the observed area. This is something that the user defines based on the visualised information, i.e. the background map, the existing network and the surroundings, the basic rules for the implementation of a specific mode network and his empirical knowledge. 
+b.	The user has to choose for which day and for which time period of a day (by giving the desired start and end time) he wants to make the analysis. As a result, only the available itineraries and their stops will be visualised in the map. 
+c.	Afterwards the user has to classify the population according to the inhabitants’ age. The following step is to extract and visualize statistics about the age group which represents the majority in each neighbourhood.
+d.	Subsequently, the user needs to define an offset distance from each neighbourhood to find out if there are mode nodes in the “nearby” area to serve the inhabitants. The distance is based on the statistics extracted in the step (d) and can be between a range of 400 and 800m. This is necessary, since the age of the people is usually related to their physical skills. Therefore, it is assumed that a neighbourhood with mainly young people can a bit more far away from a node mode in comparison with a neighbourhood mainly with elderly people (more demanding facilities are required).
+e.	As a result of the previous step, the user can see which settlements do not have easy access to the current public network, by processing the mode nodes/stops with the buffer distances. The neighbourhoods along with their offset distance in which no mode stops are included, can be defined as isolated areas. 
+f.	In order to indicate in which of those isolated areas the public transport services need to be improved, the user needs to consider the total population of each isolated neighbourhood by defining a threshold. If the population of an isolated neighbourhood is very small, then there is no reason to improve the public transport network. 
+
+Step 2: Improvement of public transport provisions
+
+Three possible methods to improve the public transport provisions are given: improving an existing itinerary (extra node for a mode), increasing the availability of specific itinerary/ies or creating a new itinerary. 
+a.	Initially, the user should choose from which isolated area is going to start the analysis. One by one the isolated areas must be chosen and analysed in a different way since they arise from different contributing factors and thus require different solution.
+b.	Then the user can require a proposed method to improve the network for the specific AOI. Therefore, the user needs to define the parameters that will help the plugin to process the data of the filtered isolated area. The different cases in which the AOI may be included, the parameters that the user should specify and the proposed by the system solution are given in the table below: 
+ 
+
+For example: The case 2 occurs when there is an itinerary that passes from the observed area but is not available for the filtered day-time period and its route includes stops that are not useful to have for the specific period of time. In detail, it is assumed that the analysis is executed for after midnight cases and the existing itinerary has as destination a university and does not pass from the centre. 
+For the parameter “destination/passes by” the user has to provide the coordinates of the desired destination.
+c.	According to the proposed by the system solution the user has to “take action”!
+i.	 If the given solution is to “Make the itinerary available for the analysed time-slot” the literally that is the exactly what the user has to do.
+ii.	If the given solution is to “Create a new itinerary” then the user needs to use the related tools and give the coordinates of the starting, ending and intermediate points by clicking on the map.
+iii.	If the given solution is to “Insert a node in the isolated area and connect it with the station of the nearby (Itinerary extension)” then the user needs to provide the new node (or nodes) on the map and let the system create the extra route.
+iv.	If the given solution is to “Modify the current itinerary of the nearby area or Create new itinerary”, then the user needs to consider the extra time that will be added on the current route and if that will be effective or will cause annoyance to the passengers. Therefore the user must provide a tolerance for the permitted extra time that the route can have. In addition, the user needs to provide the extra node/s in the isolated area and the extra node/s that needed in order to include the desired location in the itinerary. If travel time increases less than the given tolerance then the itinerary will be modify, otherwise the user has to “Create a new itinerary” (see (ii) ). 
+
 
 ![Image 1](https://github.com/gmichailidou/GEO1005-1/blob/master/support/20161201_194150.jpg)
