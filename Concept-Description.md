@@ -67,3 +67,7 @@ c.	According to the proposed by the system solution the user has to “take acti
 
 
 ![Image 1](https://github.com/gmichailidou/GEO1005-1/blob/master/support/20161201_194150.jpg)
+
+## Storyboard
+
+![](https://github.com/gmichailidou/2016_GROUP8_TFA/blob/master/support/story.jpg)
