@@ -13,7 +13,6 @@ Mainly the target of the public transport operator is to improve its provisions 
 * _Improve its services for highly density areas_ especially for the routes that lead to the city centres, areas with facilities (hospitals, schools, universities, governmental organizations, working places, supermarkets), attractions and entertainment places (archaeological places, football fields). 
 * _Improve the journey quality_ by transferring as much passengers as possible in each transportation mode. The overload of the mode can cause annoyance to the passengers, which can possibly lead to a rare use of the public transport. 
 * _Decrease the waiting time of the passengers_ by ensuring that the provided network is integrated. As a result, the buses will be able to quickly connect the surrounding areas to a nearby station, which in turn offers access to trains.
-* _Motivate citizens to travel with public transport during night time_ in order to contribute to the elimination of car accidents after the consumption of alcohol. 
 * _Provide optimal alternative solutions in cases of network maintenance/damages etc._
 
 
