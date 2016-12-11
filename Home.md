@@ -1,5 +1,8 @@
-# Hello! Welcome to the wiki of the **advISOr** plug-in! 
-## Feel free to look around and star our repository if you find it interesting.    
+# Hello!
+
+Welcome to the wiki of the **advISOr** plug-in! 
+
+Feel free to look around and star our repository if you find it interesting.    
 
 [Introduction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/Introduction)
 
