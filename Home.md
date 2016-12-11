@@ -10,7 +10,6 @@ Feel free to look around and star our repository if you find it interesting.
 
 [SDSS Concept](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/3.-SDSS-Concept)
 
-[Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Data-Preparation)
+[Stack Flow](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Stack-Flow)
 
-[Stack Flow](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Stack-Flow)
-
+[Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Data-Preparation)
