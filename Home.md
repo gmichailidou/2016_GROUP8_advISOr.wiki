@@ -12,7 +12,7 @@ Feel free to look around and star our repository if you find it interesting.
 
 [SDSS Concept](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/3.-SDSS-Concept)
 
-[Stack Flow](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Stack-Flow)
+[Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Analysis)
 
 [Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Data-Preparation)
 
