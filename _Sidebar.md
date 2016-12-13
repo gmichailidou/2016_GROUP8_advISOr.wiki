@@ -1,5 +1,6 @@
 **AdvISOr**
 
+[Home](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki)
 
 [Introduction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/1.-Introduction)
 
@@ -7,7 +8,7 @@
 
 [SDSS Concept](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/3.-SDSS-Concept)
 
-[Stack Flow](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Stack-Flow)
+[Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Analysis)
 
 [Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Data-Preparation)
 
