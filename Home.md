@@ -6,7 +6,7 @@ Feel free to look around and star our repository if you find it interesting.
 
 
 
-[1. Introduction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/1.-Introduction)
+[1. Introduction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-Introduction)
 
 [2. Use Case](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-Use-Case)
 
