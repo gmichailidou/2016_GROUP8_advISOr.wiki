@@ -2,7 +2,7 @@
 
 [1. Home](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki)
 
-[2. Introduction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-Introduction)
+![https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-About-advISOr](2. About advISOr)
 
 [3. Use Case](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/3.-Use-Case)
 
