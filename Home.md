@@ -12,6 +12,8 @@ For the course [GEO1005 - Spatial Decision Support for Planning and Crisis Manag
 
 
 
+
+
 Feel free to look around and star our repository if you find it interesting.  
 
 [1. About advISOr](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-About-advISOr)
