@@ -6,10 +6,10 @@
 
 [3. Use Case](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/3.-Use-Case)
 
-[5. Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Analysis)
+[4. Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Analysis)
 
-[6. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-Data-Preparation)
+[5. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-Data-Preparation)
 
-[7. User Interface](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-User-Interface)
+[6. User Interface](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-User-Interface)
 
-[8. Rotterdam IT Department](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/8.-Rotterdam-IT-Department)
+[7. Rotterdam IT Department](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/8.-Rotterdam-IT-Department)
