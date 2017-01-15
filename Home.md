@@ -16,6 +16,6 @@ Feel free to look around and star our repository if you find it interesting.
 
 [4. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Data-Preparation)
 
-[5. User Interface](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-User-Interface)
+[5. User-System Interaction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-User-System-Interaction)
 
 [6. Rotterdam IT Department](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-Rotterdam-IT-Department)
