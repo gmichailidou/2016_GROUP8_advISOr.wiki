@@ -8,7 +8,7 @@
 
 [4. Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Analysis)
 
-[5. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-Data-Preparation)
+[5. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Data-Preparation)
 
 [6. User Interface](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-User-Interface)
 
