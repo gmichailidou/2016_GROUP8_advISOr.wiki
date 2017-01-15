@@ -11,12 +11,14 @@ Feel free to look around and star our repository if you find it interesting.
 
 [1. About advISOr](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-About-advISOr)
 
-[2. Use Case](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-Introduction)
+[2. Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/3.-Analysis)
 
-[3. Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Analysis)
+[3. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Data-Preparation)
 
-[4. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Data-Preparation)
+[4. Quick Start Guide](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Quick-Start-Guide)
 
 [5. User-System Interaction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-User-System-Interaction)
 
-[6. Rotterdam IT Department](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-Rotterdam-IT-Department)
+[6. Visualization](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-Visualization)
+
+[7. Rotterdam IT Department](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/8.-Rotterdam-IT-Department)
