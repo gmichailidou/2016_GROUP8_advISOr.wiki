@@ -12,7 +12,7 @@ Feel free to look around and star our repository if you find it interesting.
 
 [2. Use Case](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-Introduction)
 
-[3. SDSS Concept](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-SDSS-Concept)
+[3. Analysis](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/4.-Analysis)
 
 [4. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-Data-Preparation)
 
