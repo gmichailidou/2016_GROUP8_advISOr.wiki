@@ -10,6 +10,6 @@
 
 [5. Data Preparation](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/5.-Data-Preparation)
 
-[6. User-System Interaction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-User-Interface)
+[6. User-System Interaction](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/6.-User-System-Interaction)
 
 [7. Rotterdam IT Department](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-Rotterdam-IT-Department)
