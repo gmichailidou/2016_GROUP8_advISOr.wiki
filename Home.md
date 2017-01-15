@@ -1,8 +1,6 @@
 ![](https://github.com/gmichailidou/2016_GROUP8_advISOr/blob/master/support/adv1_iconwiki.png)
 
-# Hello!
-
-Welcome to the wiki of the **advISOr** plug-in! 
+Hello! Welcome to the wiki of the **advISOr** plug-in! 
 
 Feel free to look around and star our repository if you find it interesting.    
 
