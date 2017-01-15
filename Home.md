@@ -4,10 +4,13 @@
 
 Welcome to the wiki of the **advISOr** plug-in! 
 
+AdvISOr is an SDSS plug-in for QGIS which was created to provide support and augment the decision-making skills of urban planners. 
+ 
+Developed by: Jorge Gil; Antria Christodoulou; Lydia Kotoula; Gina Michailidou
+For the course [GEO1005 - Spatial Decision Support for Planning and Crisis Management](https://github.com/jorgegil/GEO1005)
 
-Feel free to look around and star our repository if you find it interesting.    
 
-
+Feel free to look around and star our repository if you find it interesting.  
 
 [1. About advISOr](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/2.-About-advISOr)
 
@@ -22,3 +25,6 @@ Feel free to look around and star our repository if you find it interesting.
 [6. Visualization](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/7.-Visualization)
 
 [7. Rotterdam IT Department](https://github.com/gmichailidou/2016_GROUP8_advISOr/wiki/8.-Rotterdam-IT-Department)
+
+
+ 
